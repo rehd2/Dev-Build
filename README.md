@@ -51,6 +51,7 @@ This project comes pre-configured with a comprehensive set of libraries for buil
 - `expo-image-picker` - Image selection
 - `expo-file-system` - File system access
 - `expo-av` - Audio & video playback
+- `expo-video` - Video component
 - `expo-notifications` - Push notifications
 
 ### Utilities & Tools
